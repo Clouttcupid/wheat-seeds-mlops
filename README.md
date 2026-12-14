@@ -2,7 +2,7 @@
 
 An end-to-end deep learning project that identifies the variety of a wheat kernel (**Kama, Rosa or Canadian**) from 7 physical measurements. It covers the full machine learning lifecycle: data collection, visualization, preparation, a **TensorFlow/Keras** neural network, **MLflow** experiment tracking, evaluation, and **deployment on Streamlit Community Cloud**, where anyone can make predictions on new data.
 
-**Live app:** https://YOUR-APP-NAME.streamlit.app  ← *replace after deploying*
+**Live app:** (https://wheat-seeds-mlops-ntjn4kdsdn2zmvsptf3qzn.streamlit.app/)
 
 **Author:** Shanae Kassardjian, Durham College, Honours BSc Artificial Intelligence (MLOps Final Project)
 
@@ -80,17 +80,6 @@ wheat-seeds-mlops/
 
 ---
 
-## Run it yourself
-
-Requires Python 3.10 to 3.13 (3.12 recommended).
-
-```bash
-git clone https://github.com/Clouttcupid/wheat-seeds-mlops.git
-cd wheat-seeds-mlops
-python -m venv .venv
-# Windows: .venv\Scripts\activate     macOS/Linux: source .venv/bin/activate
-pip install -r requirements.txt
-```
 
 **1. Train and track experiments (about 1 to 2 minutes on a laptop CPU)**
 
@@ -114,16 +103,6 @@ streamlit run app.py
 
 **4. Or walk through everything in the notebook:** `notebooks/wheat_seeds_end_to_end.ipynb`
 
----
-
-## Deployment (Streamlit Community Cloud)
-
-1. Push this repository to GitHub (public).
-2. Go to https://share.streamlit.io and sign in with GitHub.
-3. Click **Create app** → **Deploy a public app from GitHub**.
-4. Repository: `Clouttcupid/wheat-seeds-mlops`, branch: `main`, main file path: `app.py`.
-5. Open **Advanced settings** and choose **Python 3.12**.
-6. Click **Deploy**. The first build takes a few minutes because TensorFlow is large. Every later push to `main` redeploys automatically.
 
 ## Using the app
 
